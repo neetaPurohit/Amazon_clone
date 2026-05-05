@@ -8,6 +8,7 @@
     --navbar-background-color:#0F1111;
     --color:#fff;
     --border-radius:4px;
+    --text-color:#000;
 }
 /* navbar */
 .navbar{
@@ -132,5 +133,51 @@ span{
 .hero-section{
     background-image: url(./images/hero_image.jpg);
     background-size: cover;
-    height: 600px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.hero-msg{
+    background-color: var(--color);
+    color: var(--text-color);
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    margin-top: 250px;
+    width: 80%;
+}
+.hero-msg p a{
+    color: #007185;  
+}
+/* shop section */
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #b0cbcd;
+}
+.box{
+  /* border: 2px solid black; */
+  height: 400px;
+  width: 23%;
+  background-color: var(--color);
+  padding: 20px 0px;
+  margin: 15px;
+}
+.box-img{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.box-content{
+    margin: 0 1rem 0 1rem;
+}
+.box-content p{
+     color: #007185;  
 }
